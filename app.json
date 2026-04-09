@@ -1,0 +1,102 @@
+{
+  "expo": {
+    "name": "Minimal - Spent",
+    "slug": "spent",
+    "scheme": "spent",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#16a34a"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "app.dotcraft.spent",
+      "appleTeamId": "7M7Y7Z5ZT5",
+      "splash": {
+        "image": "./assets/splash-icon.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#16a34a"
+      },
+      "entitlements": {
+        "com.apple.security.application-groups": [
+          "group.app.dotcraft.spent"
+        ]
+      }
+    },
+    "android": {
+      "package": "app.dotcraft.spends",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#16a34a"
+      },
+      "splash": {
+        "image": "./assets/splash-icon.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#16a34a"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 400,
+          "backgroundColor": "#16a34a"
+        }
+      ],
+      "@bacons/apple-targets",
+      [
+        "react-native-android-widget",
+        {
+          "widgets": [
+            {
+              "name": "SpendToday",
+              "label": "Spent Today",
+              "minWidth": "180dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 2,
+              "targetCellHeight": 1,
+              "description": "Shows today's total spending",
+              "updatePeriodMillis": 1800000
+            }
+          ]
+        }
+      ]
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "build": {
+          "experimental": {
+            "ios": {
+              "appExtensions": [
+                {
+                  "bundleIdentifier": "app.dotcraft.spent.widget",
+                  "targetName": "widget",
+                  "entitlements": {
+                    "com.apple.security.application-groups": [
+                      "group.app.dotcraft.spent"
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "projectId": "b8a54c9d-dedb-4fdb-95f3-94e68b7a71b2"
+      }
+    },
+    "owner": "philemono"
+  }
+}

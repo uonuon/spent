@@ -1,0 +1,6 @@
+.expo/
+ios/build/
+ios/Pods/
+android/build/
+android/.gradle/
+*.tsbuildinfo

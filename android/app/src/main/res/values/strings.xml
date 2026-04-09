@@ -1,0 +1,5 @@
+<resources>
+  <string name="app_name">Minimal - Spent</string>
+  <string name="widget_spendtoday_description" translatable="false">Shows today\'s total spending</string>
+  <string name="expo_splash_screen_resize_mode" translatable="false">contain</string>
+</resources>
